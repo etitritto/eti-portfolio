@@ -1,0 +1,24 @@
+{
+  "name": "eti-portfolio",
+  "version": "1.0.0",
+  "description": "Eti Tritto, AI video work",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "test": "echo \"No tests configured\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/etitritto/eti-portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/etitritto/eti-portfolio/issues"
+  },
+  "homepage": "https://github.com/etitritto/eti-portfolio#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
